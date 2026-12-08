@@ -1,6 +1,6 @@
 /*!
  * bd808's WMF gerrit css hacks
- * © 2024 Bryan Davis and contributors
+ * © 2026 Bryan Davis and contributors
  * License: http://opensource.org/licenses/MIT
  */
 body {
@@ -270,4 +270,11 @@ div.com-google-gerrit-client-change-ChangeScreen_BinderImpl_GenCss_style-star {
 .CommitLog-item:has(.CommitLog-author[title="l10n-bot@translatewiki.net"]),
 .CommitLog-item:has(.CommitLog-author[title="tools.libraryupgrader@tools.wmflabs.org"]) {
   opacity: 0.2;
+}
+
+/* override some colors */
+:root:root {
+    --status-abandoned: var(--orange-900);
+    --status-merged: var(--green-900);
+    --status-active: var(--green-100);
 }
